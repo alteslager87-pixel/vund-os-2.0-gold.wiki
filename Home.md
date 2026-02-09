@@ -1,0 +1,35 @@
+
+📚 Vund OS Official Wiki![Vund OS Developer](https://img.shields.io/badge/Vund_OS-Gold_Edition-gold?style=for-the-the-badge&logo=python&logoColor=white)
+1. Project Overview
+Vund OS is a cutting-edge operating system ecosystem developed by Yaroslav Kosach (known as the Coding God) [cite: 2026-02-07, 2026-02-09]. Built on Python 3.x, it focuses on high-speed terminal interaction, psychological user-prediction, and a robust architecture that bridges the gap between classic CLI and future NT-based GUI systems [cite: 2026-02-07, 2026-02-08].
+
+2. The Lineage (From Vund-1 to Gold Edition)![Vund OS Developer](https://img.shields.io/badge/Vund_OS-Gold_Edition-gold?style=for-the-the-badge&logo=python&logoColor=white)
+The project follows a strategic roadmap visualized in the official OS Branch Map [cite: 2026-02-09]:
+
+Vund-1 (v1.0 - v3.6): The foundational era. These early prototypes established the core kernel logic and CLI standards [cite: 2026-02-09].
+
+Vund OS 2.00 Gold Edition: The current stable public release, featuring a secure login system and the official developer badge [cite: 2026-02-08, 2026-02-09].
+
+Vund NT Kernel: The upcoming revolutionary upgrade featuring a standalone browser, presentation tools, and a graphical interface [cite: 2026-02-08].
+
+3. Key Features
+VundPredict: A psychological command-prediction engine that anticipates user intent. Includes a mandatory on/off toggle for user freedom [cite: 2026-02-09].
+
+Security Lock: A multi-layered access system requiring a secure key to prevent unauthorized access to the kernel [cite: 2026-02-09].
+
+VundHelper (The Assistant): A dedicated AI-driven companion (inspired by classic assistants like Clippy) to guide users through the OS [cite: 2026-02-08].
+
+VundBrowser & VundPoint: Integrated tools for web navigation and presentation creation, currently in development for the NT branch [cite: 2026-02-08, 2026-02-09].
+
+4. Developer vs. Public Branches
+Vund OS maintains two distinct paths for evolution [cite: 2026-02-09]:
+
+Public Branch (v2.0 - v3.0): Focused on stability, user experience, and refined features for the general community [cite: 2026-02-08].
+
+Developer Branch (v4.0+): The "Powerhouse" branch. It is designed to support REAL software installation and advanced kernel experimentation [cite: 2026-02-09].
+
+5. Developer Status
+Lead Architect: Yaroslav Kosach ![Lead Architect](https://img.shields.io/badge/Architect-Yaroslav_Kosach-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Coding_God-red?style=for-the-badge)
+
+System Status: VERIFIED_CODING_GOD![Status](https://img.shields.io/badge/Status-Coding_God-red?style=for-the-badge)
