@@ -1,6 +1,6 @@
 
 📚 Vund OS Official Wiki![Vund OS Developer](https://img.shields.io/badge/Vund_OS-Gold_Edition-gold?style=for-the-the-badge&logo=python&logoColor=white)
-1. Project Overview![Vond OS Early](https://img.shields.io/badge/Vond_OS-v1.0--1.13_Classic-999?style=flat-square&logo=codeforces)
+1. Project Overview!![Vund OS Early](https://img.shields.io/badge/Vund_OS-v1.0--1.13_Classic-999?style=flat-square&logo=codeforces)
 Vund OS is a cutting-edge operating system ecosystem developed by Yaroslav Kosach (known as the Coding God) [cite: 2026-02-07, 2026-02-09]. Built on Python 3.x, it focuses on high-speed terminal interaction, psychological user-prediction, and a robust architecture that bridges the gap between classic CLI and future NT-based GUI systems [cite: 2026-02-07, 2026-02-08].
 
 2. The Lineage (From Vund-1 to Gold Edition)![Vund OS Developer](https://img.shields.io/badge/Vund_OS-Gold_Edition-gold?style=for-the-the-badge&logo=python&logoColor=white)
@@ -26,7 +26,7 @@ Vund OS maintains two distinct paths for evolution [cite: 2026-02-09]:
 
 Public Branch (v2.0 - v3.0): Focused on stability, user experience, and refined features for the general community [cite: 2026-02-08].
 
-Developer Branch (v4.0+)![Vond 1 Developer](https://img.shields.io/badge/Vond_1-v4.0_Dev_Edition-orange?style=for-the-badge&logo=rocket): The "Powerhouse" branch. It is designed to support REAL software installation and advanced kernel experimentation [cite: 2026-02-09].
+Developer Branch (v4.0+)![Vund OS Early](https://img.shields.io/badge/Vund_OS-v1.0--1.13_Classic-999?style=flat-square&logo=codeforces): The "Powerhouse" branch. It is designed to support REAL software installation and advanced kernel experimentation [cite: 2026-02-09].
 
 5. Developer Status
 Lead Architect: Yaroslav Kosach ![Lead Architect](https://img.shields.io/badge/Architect-Yaroslav_Kosach-blue?style=for-the-badge)
