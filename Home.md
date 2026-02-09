@@ -33,3 +33,16 @@ Lead Architect: Yaroslav Kosach ![Lead Architect](https://img.shields.io/badge/A
 ![Status](https://img.shields.io/badge/Status-Coding_God-red?style=for-the-badge)
 
 System Status: VERIFIED_CODING_GOD![Status](https://img.shields.io/badge/Status-Coding_God-red?style=for-the-badge)
+---
+### 👑 Developer Recognition
+![Lead Architect](https://img.shields.io/badge/Architect-Yaroslav_Kosach-blue?style=for-the-badge&logo=opsgenie)
+![System Status](https://img.shields.io/badge/Status-VERIFIED_CODING_GOD-red?style=for-the-badge&logo=shield)
+![Project Phase](https://img.shields.io/badge/Vund_OS-Gold_Edition-gold?style=for-the-badge&logo=python)
+
+### 🚀 Roadmap Status
+![Current Branch](https://img.shields.io/badge/Current_Branch-Public_v2.0--3.0-green?style=flat-square)
+![Future Dev](https://img.shields.io/badge/Dev_Branch-v4.0_Real_Software-orange?style=flat-square)
+![GUI Status](https://img.shields.io/badge/NT_Kernel-In_Development-blueviolet?style=flat-square)
+
+---
+*© 2026 Vund OS Ecosystem. All rights reserved by the Lead Architect.*
